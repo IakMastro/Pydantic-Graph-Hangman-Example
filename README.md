@@ -42,4 +42,4 @@ The game is an cli implemented with typer. The three commands that it supports a
 > step of the game works.
 >
 > Note: The beta Pydantic Graph does not support the `cli` command.
-> The project will be updated when the beta version is released.
+> Checkout the [beta branch](https://github.com/IakMastro/Pydantic-Graph-Hangman-Example/tree/beta) to see the game implemented with the beta version of Pydantic Graph.
